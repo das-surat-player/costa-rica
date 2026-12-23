@@ -1,0 +1,6 @@
+{
+  "name": "Ruta Pura Vida — Costa Rica Road-Trip Planner",
+  "description": "Interactive multi-stop Google Maps road-trip planner from Manuel Antonio to La Fortuna with draggable stop reordering, live drive-time leg summaries, scenic spot discovery, and day-by-day travel notes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
